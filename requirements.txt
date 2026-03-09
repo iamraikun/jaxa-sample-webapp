@@ -1,0 +1,6 @@
+streamlit
+pandas
+openpyxl
+requests
+beautifulsoup4
+urllib3
